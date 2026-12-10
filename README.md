@@ -1,8 +1,7 @@
 # 추천 알고리즘 방식 비교: 인기도 · 협업 필터링(ALS) · 콘텐츠 기반
 
 MovieLens-1M 평점 기록만 주어졌을 때 세 방식 중 어느 것이 다음에 볼 영화 10편을 가장 정확하면서도 다양하게 추천하는지 같은 조건에서 비교합니다.
-
-- 보고서: [`report/REPORT.md`](report/REPORT.md) 
+ 
 - 비교 방식: ① 인기도 기반, ② 협업 필터링 (암시적 피드백 ALS), ③ 콘텐츠 기반 (장르 TF-IDF). 바닥 기준선으로 무작위 추천도 함께 돌립니다.
 - 지표: NDCG@10, Recall@10, Intra-List Diversity, Catalog Coverage, Novelty, 콜드스타트 NDCG@10, 학습 시간, 추천 지연
 
