@@ -1,0 +1,105 @@
+$ python -m src.experiment --data-dir data/ml-1m --out results --seeds 5
+[data] {"n_ratings": 1000209, "n_users": 6040, "n_items": 3706, "density": 0.044683625622312845, "n_positive": 575281, "train_positive": 463020, "test_users_with_positive": 1762, "eval_users": 1120, "cold_users": 41, "excluded_no_history_users": 642, "python": "3.13.18", "machine": "x86_64", "cpu_count": 2}
+[tune] 검증 구간에서 설정 고르기
+  [tune] Random     {}                                            NDCG@10=0.0124
+  [tune] Popularity {"window": 1.0}                               NDCG@10=0.1745
+  [tune] Popularity {"window": 0.5}                               NDCG@10=0.1731
+  [tune] Popularity {"window": 0.2}                               NDCG@10=0.1719
+  [tune] Popularity {"window": 0.1}                               NDCG@10=0.1730
+  [tune] Popularity {"window": 0.05}                              NDCG@10=0.1733
+  [tune] ALS        {"factors": 16, "reg": 10.0, "alpha": 0.5}    NDCG@10=0.1767
+  [tune] ALS        {"factors": 16, "reg": 10.0, "alpha": 1.0}    NDCG@10=0.1778
+  [tune] ALS        {"factors": 16, "reg": 10.0, "alpha": 2.0}    NDCG@10=0.1773
+  [tune] ALS        {"factors": 16, "reg": 10.0, "alpha": 5.0}    NDCG@10=0.1701
+  [tune] ALS        {"factors": 16, "reg": 50.0, "alpha": 0.5}    NDCG@10=0.1868
+  [tune] ALS        {"factors": 16, "reg": 50.0, "alpha": 1.0}    NDCG@10=0.1871
+  [tune] ALS        {"factors": 16, "reg": 50.0, "alpha": 2.0}    NDCG@10=0.1849
+  [tune] ALS        {"factors": 16, "reg": 50.0, "alpha": 5.0}    NDCG@10=0.1795
+  [tune] ALS        {"factors": 16, "reg": 200.0, "alpha": 0.5}   NDCG@10=0.1697
+  [tune] ALS        {"factors": 16, "reg": 200.0, "alpha": 1.0}   NDCG@10=0.1709
+  [tune] ALS        {"factors": 16, "reg": 200.0, "alpha": 2.0}   NDCG@10=0.1868
+  [tune] ALS        {"factors": 16, "reg": 200.0, "alpha": 5.0}   NDCG@10=0.1966
+  [tune] ALS        {"factors": 16, "reg": 500.0, "alpha": 0.5}   NDCG@10=0.1683
+  [tune] ALS        {"factors": 16, "reg": 500.0, "alpha": 1.0}   NDCG@10=0.1683
+  [tune] ALS        {"factors": 16, "reg": 500.0, "alpha": 2.0}   NDCG@10=0.1711
+  [tune] ALS        {"factors": 16, "reg": 500.0, "alpha": 5.0}   NDCG@10=0.1747
+  [tune] ALS        {"factors": 32, "reg": 10.0, "alpha": 0.5}    NDCG@10=0.1699
+  [tune] ALS        {"factors": 32, "reg": 10.0, "alpha": 1.0}    NDCG@10=0.1623
+  [tune] ALS        {"factors": 32, "reg": 10.0, "alpha": 2.0}    NDCG@10=0.1623
+  [tune] ALS        {"factors": 32, "reg": 10.0, "alpha": 5.0}    NDCG@10=0.1542
+  [tune] ALS        {"factors": 32, "reg": 50.0, "alpha": 0.5}    NDCG@10=0.1869
+  [tune] ALS        {"factors": 32, "reg": 50.0, "alpha": 1.0}    NDCG@10=0.1864
+  [tune] ALS        {"factors": 32, "reg": 50.0, "alpha": 2.0}    NDCG@10=0.1795
+  [tune] ALS        {"factors": 32, "reg": 50.0, "alpha": 5.0}    NDCG@10=0.1647
+  [tune] ALS        {"factors": 32, "reg": 200.0, "alpha": 0.5}   NDCG@10=0.1697
+  [tune] ALS        {"factors": 32, "reg": 200.0, "alpha": 1.0}   NDCG@10=0.1709
+  [tune] ALS        {"factors": 32, "reg": 200.0, "alpha": 2.0}   NDCG@10=0.1863
+  [tune] ALS        {"factors": 32, "reg": 200.0, "alpha": 5.0}   NDCG@10=0.1971
+  [tune] ALS        {"factors": 32, "reg": 500.0, "alpha": 0.5}   NDCG@10=0.1683
+  [tune] ALS        {"factors": 32, "reg": 500.0, "alpha": 1.0}   NDCG@10=0.1683
+  [tune] ALS        {"factors": 32, "reg": 500.0, "alpha": 2.0}   NDCG@10=0.1711
+  [tune] ALS        {"factors": 32, "reg": 500.0, "alpha": 5.0}   NDCG@10=0.1747
+  [tune] ALS        {"factors": 64, "reg": 10.0, "alpha": 0.5}    NDCG@10=0.1547
+  [tune] ALS        {"factors": 64, "reg": 10.0, "alpha": 1.0}    NDCG@10=0.1522
+  [tune] ALS        {"factors": 64, "reg": 10.0, "alpha": 2.0}    NDCG@10=0.1516
+  [tune] ALS        {"factors": 64, "reg": 10.0, "alpha": 5.0}    NDCG@10=0.1406
+  [tune] ALS        {"factors": 64, "reg": 50.0, "alpha": 0.5}    NDCG@10=0.1874
+  [tune] ALS        {"factors": 64, "reg": 50.0, "alpha": 1.0}    NDCG@10=0.1887
+  [tune] ALS        {"factors": 64, "reg": 50.0, "alpha": 2.0}    NDCG@10=0.1761
+  [tune] ALS        {"factors": 64, "reg": 50.0, "alpha": 5.0}    NDCG@10=0.1601
+  [tune] ALS        {"factors": 64, "reg": 200.0, "alpha": 0.5}   NDCG@10=0.1697
+  [tune] ALS        {"factors": 64, "reg": 200.0, "alpha": 1.0}   NDCG@10=0.1709
+  [tune] ALS        {"factors": 64, "reg": 200.0, "alpha": 2.0}   NDCG@10=0.1879
+  [tune] ALS        {"factors": 64, "reg": 200.0, "alpha": 5.0}   NDCG@10=0.1972
+  [tune] ALS        {"factors": 64, "reg": 500.0, "alpha": 0.5}   NDCG@10=0.1683
+  [tune] ALS        {"factors": 64, "reg": 500.0, "alpha": 1.0}   NDCG@10=0.1683
+  [tune] ALS        {"factors": 64, "reg": 500.0, "alpha": 2.0}   NDCG@10=0.1711
+  [tune] ALS        {"factors": 64, "reg": 500.0, "alpha": 5.0}   NDCG@10=0.1747
+  [tune] ALS        {"factors": 128, "reg": 10.0, "alpha": 0.5}   NDCG@10=0.1288
+  [tune] ALS        {"factors": 128, "reg": 10.0, "alpha": 1.0}   NDCG@10=0.1311
+  [tune] ALS        {"factors": 128, "reg": 10.0, "alpha": 2.0}   NDCG@10=0.1360
+  [tune] ALS        {"factors": 128, "reg": 10.0, "alpha": 5.0}   NDCG@10=0.1365
+  [tune] ALS        {"factors": 128, "reg": 50.0, "alpha": 0.5}   NDCG@10=0.1868
+  [tune] ALS        {"factors": 128, "reg": 50.0, "alpha": 1.0}   NDCG@10=0.1882
+  [tune] ALS        {"factors": 128, "reg": 50.0, "alpha": 2.0}   NDCG@10=0.1736
+  [tune] ALS        {"factors": 128, "reg": 50.0, "alpha": 5.0}   NDCG@10=0.1552
+  [tune] ALS        {"factors": 128, "reg": 200.0, "alpha": 0.5}  NDCG@10=0.1697
+  [tune] ALS        {"factors": 128, "reg": 200.0, "alpha": 1.0}  NDCG@10=0.1709
+  [tune] ALS        {"factors": 128, "reg": 200.0, "alpha": 2.0}  NDCG@10=0.1876
+  [tune] ALS        {"factors": 128, "reg": 200.0, "alpha": 5.0}  NDCG@10=0.1968
+  [tune] ALS        {"factors": 128, "reg": 500.0, "alpha": 0.5}  NDCG@10=0.1683
+  [tune] ALS        {"factors": 128, "reg": 500.0, "alpha": 1.0}  NDCG@10=0.1683
+  [tune] ALS        {"factors": 128, "reg": 500.0, "alpha": 2.0}  NDCG@10=0.1711
+  [tune] ALS        {"factors": 128, "reg": 500.0, "alpha": 5.0}  NDCG@10=0.1747
+  [tune] Content    {"use_idf": true}                             NDCG@10=0.0094
+  [tune] Content    {"use_idf": false}                            NDCG@10=0.0126
+[tune] best: {"Random": {}, "Popularity": {"window": 1.0}, "ALS": {"factors": 64, "reg": 200.0, "alpha": 5.0}, "Content": {"use_idf": false}}
+[seed 0] Random     NDCG=0.0151 Recall=0.0028 ILD=0.783 Cov=0.953 Nov=7.74 Cold=0.0175 fit=0.00s lat=0.08ms
+[seed 0] Popularity NDCG=0.2272 Recall=0.0543 ILD=0.680 Cov=0.035 Nov=1.88 Cold=0.2770 fit=0.00s lat=0.07ms
+[seed 0] ALS        NDCG=0.2682 Recall=0.0699 ILD=0.690 Cov=0.081 Nov=2.19 Cold=0.2711 fit=6.63s lat=0.16ms
+[seed 0] Content    NDCG=0.0195 Recall=0.0046 ILD=0.078 Cov=0.177 Nov=7.53 Cold=0.0142 fit=0.00s lat=0.08ms
+[seed 1] Random     NDCG=0.0127 Recall=0.0031 ILD=0.779 Cov=0.950 Nov=7.73 Cold=0.0096 fit=0.00s lat=0.07ms
+[seed 1] Popularity NDCG=0.2272 Recall=0.0543 ILD=0.680 Cov=0.035 Nov=1.88 Cold=0.2770 fit=0.00s lat=0.07ms
+[seed 1] ALS        NDCG=0.2684 Recall=0.0699 ILD=0.690 Cov=0.081 Nov=2.19 Cold=0.2713 fit=7.54s lat=0.17ms
+[seed 1] Content    NDCG=0.0235 Recall=0.0064 ILD=0.078 Cov=0.177 Nov=7.61 Cold=0.0304 fit=0.00s lat=0.09ms
+[seed 2] Random     NDCG=0.0144 Recall=0.0024 ILD=0.778 Cov=0.950 Nov=7.71 Cold=0.0155 fit=0.00s lat=0.10ms
+[seed 2] Popularity NDCG=0.2272 Recall=0.0543 ILD=0.680 Cov=0.035 Nov=1.88 Cold=0.2770 fit=0.00s lat=0.07ms
+[seed 2] ALS        NDCG=0.2683 Recall=0.0699 ILD=0.690 Cov=0.081 Nov=2.19 Cold=0.2711 fit=7.43s lat=0.27ms
+[seed 2] Content    NDCG=0.0223 Recall=0.0052 ILD=0.078 Cov=0.175 Nov=7.75 Cold=0.0219 fit=0.01s lat=0.09ms
+[seed 3] Random     NDCG=0.0147 Recall=0.0031 ILD=0.779 Cov=0.950 Nov=7.74 Cold=0.0171 fit=0.00s lat=0.08ms
+[seed 3] Popularity NDCG=0.2272 Recall=0.0543 ILD=0.680 Cov=0.035 Nov=1.88 Cold=0.2770 fit=0.01s lat=0.07ms
+[seed 3] ALS        NDCG=0.2684 Recall=0.0700 ILD=0.690 Cov=0.081 Nov=2.19 Cold=0.2711 fit=7.83s lat=0.23ms
+[seed 3] Content    NDCG=0.0250 Recall=0.0055 ILD=0.077 Cov=0.177 Nov=7.23 Cold=0.0137 fit=0.00s lat=0.10ms
+[seed 4] Random     NDCG=0.0173 Recall=0.0032 ILD=0.781 Cov=0.948 Nov=7.70 Cold=0.0150 fit=0.00s lat=0.08ms
+[seed 4] Popularity NDCG=0.2272 Recall=0.0543 ILD=0.680 Cov=0.035 Nov=1.88 Cold=0.2770 fit=0.01s lat=0.07ms
+[seed 4] ALS        NDCG=0.2682 Recall=0.0700 ILD=0.690 Cov=0.082 Nov=2.19 Cold=0.2713 fit=8.61s lat=0.20ms
+[seed 4] Content    NDCG=0.0214 Recall=0.0047 ILD=0.078 Cov=0.175 Nov=7.56 Cold=0.0251 fit=0.00s lat=0.08ms
+
+[summary] 5회 평균
+            ndcg@10_mean  recall@10_mean  ild_mean  coverage_mean  novelty_mean  cold_ndcg@10_mean  warm_ndcg@10_mean  fit_sec_mean  latency_ms_mean
+model                                                                                                                                               
+Random            0.0149          0.0029    0.7800         0.9502        7.7224             0.0149             0.0149        0.0001           0.0822
+Popularity        0.2272          0.0543    0.6801         0.0348        1.8823             0.2770             0.2253        0.0044           0.0718
+ALS               0.2683          0.0699    0.6896         0.0814        2.1916             0.2712             0.2682        7.6068           0.2039
+Content           0.0223          0.0053    0.0775         0.1760        7.5357             0.0211             0.0224        0.0048           0.0871
+

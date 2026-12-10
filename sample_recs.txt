@@ -1,0 +1,51 @@
+사용자 내부번호 952 (학습 긍정 이력 91개, 테스트 긍정 87개)
+학습 이력 일부: Toy Story (1995); Crumb (1994); Devil in a Blue Dress (1995); Hoop Dreams (1994); Star Wars: Episode IV - A New Hope (1977); Maverick (1994); Blade Runner (1982); Nightmare Before Christmas, The (1993)
+
+[Random]
+   1.   Demolition Man (1993)
+   2.   Peter's Friends (1992)
+   3.   Sophie's Choice (1982)
+   4.   Killer Shrews, The (1959)
+   5.   Grandfather, The (El Abuelo) (1998)
+   6.   Jason's Lyric (1994)
+   7.   Love and Death on Long Island (1997)
+   8.   Two or Three Things I Know About Her (1966)
+   9.   Pokémon: The First Movie (1998)
+  10.   Action Jackson (1988)
+
+[Popularity]
+   1. O Saving Private Ryan (1998)
+   2.   Raiders of the Lost Ark (1981)
+   3. O Silence of the Lambs, The (1991)
+   4. O Matrix, The (1999)
+   5.   Star Wars: Episode VI - Return of the Jedi (1983)
+   6.   Sixth Sense, The (1999)
+   7. O Fargo (1996)
+   8. O Terminator 2: Judgment Day (1991)
+   9.   Schindler's List (1993)
+  10. O Shawshank Redemption, The (1994)
+
+[ALS]
+   1.   Being John Malkovich (1999)
+   2.   Sixth Sense, The (1999)
+   3. O Matrix, The (1999)
+   4. O Terminator 2: Judgment Day (1991)
+   5. O Fargo (1996)
+   6.   Star Wars: Episode VI - Return of the Jedi (1983)
+   7. O Silence of the Lambs, The (1991)
+   8. O Shakespeare in Love (1998)
+   9.   Raiders of the Lost Ark (1981)
+  10. O Godfather, The (1972)
+
+[Content]
+   1.   Bicentennial Man (1999)
+   2.   Deep Impact (1998)
+   3.   Buffalo 66 (1998)
+   4.   Faster Pussycat! Kill! Kill! (1965)
+   5.   Get Shorty (1995)
+   6.   Thirteenth Floor, The (1999)
+   7.   Communion (1989)
+   8.   Gattaca (1997)
+   9.   House of Yes, The (1997)
+  10.   Arachnophobia (1990)
+

@@ -1,0 +1,27 @@
+{
+  "unique_genre_combos": 301,
+  "items_per_combo_mean": 12.312292358803987,
+  "largest_combo_size": 759,
+  "single_genre_item_share": 0.5078251484079871,
+  "train_share_top1pct_items": 0.12956027686595917,
+  "test_share_top1pct_items": 0.07293409762523588,
+  "test_share_top10_items": 0.021736034464342933,
+  "test_positive_on_items_without_train_positive": 0.001993804963150212,
+  "content_variants": {
+    "Content": {
+      "ndcg@10": 0.022323478890065793,
+      "ild": 0.07748882472515106,
+      "coverage": 0.1760388559093362,
+      "novelty": 7.535691738128662
+    },
+    "Content+PopTie": {
+      "ndcg@10": 0.0836063834868366,
+      "ild": 0.078154057264328,
+      "coverage": 0.21802482460874256,
+      "novelty": 4.660656452178955
+    }
+  },
+  "als_pop_overlap_mean": 0.5165178571428571,
+  "als_recs_in_top100_popular": 0.9008928571428572,
+  "pop_recs_in_top100_popular": 0.9948214285714285
+}

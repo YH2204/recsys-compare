@@ -1,0 +1,33 @@
+{
+  "data": {
+    "n_ratings": 1000209,
+    "n_users": 6040,
+    "n_items": 3706,
+    "density": 0.044683625622312845,
+    "n_positive": 575281,
+    "train_positive": 463020,
+    "test_users_with_positive": 1762,
+    "eval_users": 1120,
+    "cold_users": 41,
+    "excluded_no_history_users": 642,
+    "python": "3.13.18",
+    "machine": "x86_64",
+    "cpu_count": 2
+  },
+  "best_params": {
+    "Random": {},
+    "Popularity": {
+      "window": 1.0
+    },
+    "ALS": {
+      "factors": 64,
+      "reg": 200.0,
+      "alpha": 5.0
+    },
+    "Content": {
+      "use_idf": false
+    }
+  },
+  "seeds": 5,
+  "k": 10
+}

@@ -1,0 +1,6 @@
+data/ml-1m/
+data/*.zip
+data/mock/
+results_mock/
+__pycache__/
+*.pyc
